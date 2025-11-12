@@ -1,0 +1,22 @@
+@import "tailwindcss";
+@plugin "tailwind-clamp";
+
+@theme {
+  /* backgroun colors */
+  --color-bgGreen1: #a0f1bd;
+  --color-bgGreen2: #2e4f21;
+  --color-bgGreen3: #d2f8dc;
+  --color-bgOffWhite: #f9f9f9;
+  --color-bgOffWhite2: #f4f7f5;
+  /* accent colors */
+  --color-accentGreen: #d2f8dc;
+  --color-accentGrey: #d7d7d7;
+  /* text colors */
+  --color-textGreen1: #2e4f21;
+  --color-textGreen2: #506349;
+  --color-textGreen3: #7d9276;
+  --color-textGreen4: #d5e4d0;
+  /* divider color */
+  --color-divderGreen1: #2e4f21;
+  --color-divderGreen2: #c7c7c7;
+}
