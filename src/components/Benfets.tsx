@@ -31,7 +31,6 @@ const Benfets = () => {
 
   return (
     <section className="mt-20 px-4 md:px-10">
-      {/* Header */}
       <div className="grid md:grid-cols-2">
         <Text as="h2" size="heading2" className="text-textGreen1 mb-4">
           Smart Finance for Everyone

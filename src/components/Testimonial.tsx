@@ -101,7 +101,7 @@ const Testimonial = () => {
         </div>
       </div>
       <img
-        src="public/Image break section.png"
+        src="/Image break section.png"
         alt="img break"
         className="w-full my-20 md:my-24"
       />
